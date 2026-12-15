@@ -1,0 +1,4 @@
+level,label,shuffle,dlq,unique_dlq,redeliveries,elapsed_ms
+1,Level 1,33422,0,0,0,643.079
+2,Level 2,1200,0,0,0,141.872
+4,Level 4,1233,17,15,6,165.116

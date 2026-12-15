@@ -3,6 +3,7 @@ set default-list := true
 
 import "lab2/lab2.just"
 import "lab3/lab3.just"
+import "lab4/lab4.just"
 
 _configure_template preset:
     cmake --preset {{preset}} --fresh

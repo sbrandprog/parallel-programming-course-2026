@@ -246,11 +246,11 @@
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb( 31, 119, 180)'  d='M945.60,348.36 L984.61,348.36 M93.74,609.98 L242.80,579.43 L391.86,538.77 L540.92,504.93 L689.98,531.25  '/>	<use xlink:href='#gpPt6' transform='translate(93.74,609.98) scale(4.95)' color='rgb( 31, 119, 180)'/>
-	<use xlink:href='#gpPt6' transform='translate(242.80,579.43) scale(4.95)' color='rgb( 31, 119, 180)'/>
-	<use xlink:href='#gpPt6' transform='translate(391.86,538.77) scale(4.95)' color='rgb( 31, 119, 180)'/>
-	<use xlink:href='#gpPt6' transform='translate(540.92,504.93) scale(4.95)' color='rgb( 31, 119, 180)'/>
-	<use xlink:href='#gpPt6' transform='translate(689.98,531.25) scale(4.95)' color='rgb( 31, 119, 180)'/>
+	<path stroke='rgb( 31, 119, 180)'  d='M945.60,348.36 L984.61,348.36 M93.74,609.92 L242.80,580.53 L391.86,547.03 L540.92,514.73 L689.98,538.95  '/>	<use xlink:href='#gpPt6' transform='translate(93.74,609.92) scale(4.95)' color='rgb( 31, 119, 180)'/>
+	<use xlink:href='#gpPt6' transform='translate(242.80,580.53) scale(4.95)' color='rgb( 31, 119, 180)'/>
+	<use xlink:href='#gpPt6' transform='translate(391.86,547.03) scale(4.95)' color='rgb( 31, 119, 180)'/>
+	<use xlink:href='#gpPt6' transform='translate(540.92,514.73) scale(4.95)' color='rgb( 31, 119, 180)'/>
+	<use xlink:href='#gpPt6' transform='translate(689.98,538.95) scale(4.95)' color='rgb( 31, 119, 180)'/>
 	<use xlink:href='#gpPt6' transform='translate(965.10,348.36) scale(4.95)' color='rgb( 31, 119, 180)'/>
 </g>
 	</g>
@@ -261,11 +261,11 @@
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(214,  39,  40)'  d='M945.60,364.86 L984.61,364.86 M93.74,605.23 L242.80,575.56 L391.86,538.77 L540.92,512.57 L689.98,528.50  '/>	<use xlink:href='#gpPt8' transform='translate(93.74,605.23) scale(4.95)' color='rgb(214,  39,  40)'/>
-	<use xlink:href='#gpPt8' transform='translate(242.80,575.56) scale(4.95)' color='rgb(214,  39,  40)'/>
-	<use xlink:href='#gpPt8' transform='translate(391.86,538.77) scale(4.95)' color='rgb(214,  39,  40)'/>
-	<use xlink:href='#gpPt8' transform='translate(540.92,512.57) scale(4.95)' color='rgb(214,  39,  40)'/>
-	<use xlink:href='#gpPt8' transform='translate(689.98,528.50) scale(4.95)' color='rgb(214,  39,  40)'/>
+	<path stroke='rgb(214,  39,  40)'  d='M945.60,364.86 L984.61,364.86 M93.74,610.12 L242.80,579.63 L391.86,550.86 L540.92,529.46 L689.98,541.23  '/>	<use xlink:href='#gpPt8' transform='translate(93.74,610.12) scale(4.95)' color='rgb(214,  39,  40)'/>
+	<use xlink:href='#gpPt8' transform='translate(242.80,579.63) scale(4.95)' color='rgb(214,  39,  40)'/>
+	<use xlink:href='#gpPt8' transform='translate(391.86,550.86) scale(4.95)' color='rgb(214,  39,  40)'/>
+	<use xlink:href='#gpPt8' transform='translate(540.92,529.46) scale(4.95)' color='rgb(214,  39,  40)'/>
+	<use xlink:href='#gpPt8' transform='translate(689.98,541.23) scale(4.95)' color='rgb(214,  39,  40)'/>
 	<use xlink:href='#gpPt8' transform='translate(965.10,364.86) scale(4.95)' color='rgb(214,  39,  40)'/>
 </g>
 	</g>

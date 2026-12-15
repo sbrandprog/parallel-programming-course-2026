@@ -246,7 +246,7 @@
 	</g>
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb( 31, 119, 180)'  d='M945.60,348.36 L984.61,348.36 M93.74,612.96 L242.80,588.50 L391.86,544.47 L540.92,510.23 L689.98,510.23  '/>	<use xlink:href='#gpPt6' transform='translate(93.74,612.96) scale(4.95)' color='rgb( 31, 119, 180)'/>
+	<path stroke='rgb( 31, 119, 180)'  d='M945.60,348.36 L984.61,348.36 M93.74,609.84 L242.80,588.50 L391.86,544.47 L540.92,510.23 L689.98,510.23  '/>	<use xlink:href='#gpPt6' transform='translate(93.74,609.84) scale(4.95)' color='rgb( 31, 119, 180)'/>
 	<use xlink:href='#gpPt6' transform='translate(242.80,588.50) scale(4.95)' color='rgb( 31, 119, 180)'/>
 	<use xlink:href='#gpPt6' transform='translate(391.86,544.47) scale(4.95)' color='rgb( 31, 119, 180)'/>
 	<use xlink:href='#gpPt6' transform='translate(540.92,510.23) scale(4.95)' color='rgb( 31, 119, 180)'/>

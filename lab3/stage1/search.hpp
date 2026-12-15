@@ -58,7 +58,7 @@ struct FlightPath
     }
 };
 
-struct Candidate
+struct alignas(32) Candidate
 {
     int32_t price = 0;
     int32_t duration = 0;
